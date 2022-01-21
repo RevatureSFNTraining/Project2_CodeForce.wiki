@@ -1,10 +1,10 @@
 _**Andrew**_
 
-Working On : &emsp; 
+Working On : &emsp; P2 Work
 
-Roadblocks : &emsp;&nbsp; 
+Roadblocks : &emsp;&nbsp; None Currently
 
-Continuing : &emsp;&ensp; 
+Continuing : &emsp;&ensp; Study new content
 
 ------------------------------------------------------------------------------------
 
@@ -40,11 +40,11 @@ Continuing : &emsp;&ensp; P2
 
 _**Anna**_
 
-Working On : &emsp; 
+Working On : &emsp; Researching Package Based Development and Aura Controllers / VIsualforce
 
-Roadblocks : &emsp;&nbsp; 
+Roadblocks : &emsp;&nbsp; None
 
-Continuing : &emsp;&ensp; 
+Continuing : &emsp;&ensp; More p2 work
 
 ------------------------------------------------------------------------------------
 
