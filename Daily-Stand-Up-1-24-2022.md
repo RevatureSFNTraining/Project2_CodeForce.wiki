@@ -30,11 +30,11 @@ Continuing : &emsp;&ensp; p2, pd1 study
 
 _**Sean**_
 
-Working On : &emsp; 
+Working On : &emsp; Pd1 Study
 
-Roadblocks : &emsp;&nbsp; 
+Roadblocks : &emsp;&nbsp; None currently
 
-Continuing : &emsp;&ensp; 
+Continuing : &emsp;&ensp; Quiz working on P-2
 
 ------------------------------------------------------------------------------------
 
