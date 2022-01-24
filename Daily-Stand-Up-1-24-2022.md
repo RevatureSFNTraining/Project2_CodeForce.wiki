@@ -50,8 +50,8 @@ Continuing : &emsp;&ensp; Making sure everyone knows what they are working on an
 
 _**Mohamed**_
 
-Working On : &emsp; 
+Working On : &emsp; Aura quiz, P2
 
-Roadblocks : &emsp;&nbsp; 
+Roadblocks : &emsp;&nbsp; None
 
-Continuing : &emsp;&ensp; 
+Continuing : &emsp;&ensp; P2
