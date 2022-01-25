@@ -50,8 +50,8 @@ Continuing : &emsp;&ensp; p2 with team and pd1
 
 _**Mohamed**_
 
-Working On : &emsp; 
+Working On : &emsp; P2, LMS aura + lwc
 
-Roadblocks : &emsp;&nbsp; 
+Roadblocks : &emsp;&nbsp; None
 
-Continuing : &emsp;&ensp; 
+Continuing : &emsp;&ensp; P2
