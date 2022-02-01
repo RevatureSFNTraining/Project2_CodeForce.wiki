@@ -40,11 +40,11 @@ Continuing : &emsp;&ensp; p2, studying
 
 _**Anna**_
 
-Working On : &emsp; 
+Working On : &emsp; aura component and p2 deployment
 
-Roadblocks : &emsp;&nbsp; 
+Roadblocks : &emsp;&nbsp; deployment is confusing
 
-Continuing : &emsp;&ensp; 
+Continuing : &emsp;&ensp; pd1 study
 
 ------------------------------------------------------------------------------------
 
