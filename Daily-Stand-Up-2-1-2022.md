@@ -50,8 +50,8 @@ Continuing : &emsp;&ensp;
 
 _**Mohamed**_
 
-Working On : &emsp; 
+Working On : &emsp; p2 – lwc component (coordination)
 
-Roadblocks : &emsp;&nbsp; 
+Roadblocks : &emsp;&nbsp; having trouble deploying to org
 
-Continuing : &emsp;&ensp; 
+Continuing : &emsp;&ensp; P2- finish lwc component, push/merge
