@@ -40,11 +40,11 @@ Continuing : &emsp;&ensp; p2 presentation, & further pd1 prep
 
 _**Anna**_
 
-Working On : &emsp; 
+Working On : &emsp; presentation prep
 
-Roadblocks : &emsp;&nbsp; 
+Roadblocks : &emsp;&nbsp; NONE
 
-Continuing : &emsp;&ensp; 
+Continuing : &emsp;&ensp; Pd1
 
 ------------------------------------------------------------------------------------
 
