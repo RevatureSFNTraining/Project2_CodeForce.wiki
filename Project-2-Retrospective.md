@@ -1,4 +1,4 @@
-_**What Went Well : **_
+_**What Went Well :**_
 
 &emsp;- Individual Component Development
 
@@ -9,7 +9,7 @@ _**What Went Well : **_
 &emsp;- Dividing out Individual Tasks & Knowing What each Person needed to Do
 
 
-_**What Could Be Improved : **_
+_**What Could Be Improved :**_
 
 &emsp;- Coordination of Ideas (Staying on the Same Page)
 
@@ -18,7 +18,7 @@ _**What Could Be Improved : **_
 &emsp;- Not understanding the Interconnection of the Big Picture / End Goal
 
 
-_**What We Take Away From this Project : **_ 
+_**What We Take Away From this Project :**_ 
 
 &emsp;- The Importance of Understanding the End Goal when we split off into Individual Work
 
